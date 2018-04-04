@@ -62,6 +62,7 @@ b. What kind of relationship does the resistance have as a function of the force
 
 It is almost linear and I found this theoretical value of the pressure - resistance
 
+![](https://drive.google.com/file/d/1Z6gTqA6_CVIxvAzrg1viqGLVl44q1eQz/view?usp=sharing)
  
 c. Can you change the LED fading code values so that you get the full range of output voltages from the LED when using your FSR?
 
