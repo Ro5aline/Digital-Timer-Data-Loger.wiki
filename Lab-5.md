@@ -1,9 +1,14 @@
-# Data logging with Rpi and Arduino
-Group Member:
-Lisa Li wl598
+**Cornell University**
 
-Mana Yang jy762
+**CS 5424: Interactive Device**
 
+**Lab5: Data logging with Rpi and Arduino**
+
+**Jieneng Yang**
+
+**Wanlin Li**
+
+**04/04/2018**
 ## Part A. Writing to the Serial Monitor
 
 a. Based on the readings from the serial monitor, what is the range of the analog values being read?
