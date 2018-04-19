@@ -81,8 +81,10 @@ We think it is better to map the outputs in Arduino code, intuitively I think mo
 ## How often do you need to be sending data from the Arduino?
 
 The baud rate for the serial we choose 115200, the sampling frequency increase to achieve a better sample.
-Include a copy of the Arduino code, and a copy of your Server client-sideide code.
+Include a copy of the Arduino code, and a copy of your Server client-sideline code.
 
 # Part C. Make it yours
 
 Upload video of your Etch-a-Sketch in action, being used by someone else in the class!
+https://youtu.be/ki1FlJ_rtMk
+
