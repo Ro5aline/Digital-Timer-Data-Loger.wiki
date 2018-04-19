@@ -1,3 +1,15 @@
+**Cornell University**
+
+**CS 5424: Interactive Device**
+
+**Lab4: Digital Timer**
+
+**Jieneng Yang**
+
+**Wanlin Li**
+
+**04/04/2018**
+
 # PART A
 ## # PART A
 1.Blinking LEDs with Arduino
