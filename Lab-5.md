@@ -45,6 +45,7 @@ b. How would you get your analog data from the ADC to be bite-sized?
 Since a byte is 8 bits, can read every 8 bits and then do the conversion. Or to use struck in C which is what we have implemented in the lab.
 
 After we have implemented basic designs with the OLED display, we are moving on to build a wifi connected IOT device with a server running under Cornell network. This design is built to simulate the 80s arcade game, users can play this pong game and interact with other players under wifi network, the project is built in groups of 2 with 2 devices, so can be tested out for playing with both AI and real person.
+![](https://github.com/Ro5aline/Etch-Sketch/blob/master/IMG_1813.JPG)
 
 a.Use the lab camera or your own camera/cell phone to record and upload a short demo video of your logger in action.
 
